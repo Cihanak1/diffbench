@@ -12,3 +12,4 @@ Welcome to the `diffbench` documentation! Use the guides below to explore the ar
 - **[Statistical Methodology](./statistical-methodology.md)** — Batch auto-calibration, interleaved `A/B` sampling, Welch's t-test, Mann-Whitney U, Cliff's delta, and bootstrap confidence intervals.
 - **[Cross-Language Workers](./cross-language-workers.md)** — Verifying and benchmarking Python, Rust, Go, or C implementations with `cmd:` and `jsonl:`.
 - **[CI & Coding Agent Workflows](./ci-and-agents.md)** — GitHub Actions summary gates, JSON artifacts, and using `SKILL.md` with coding agents.
+- **[Reading a Report](./reading-reports.md)** — Interpret equivalence cases, timing samples and bootstrap intervals.
